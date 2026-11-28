@@ -1,0 +1,46 @@
+{
+  "info": {
+    "name": "TP3 Calculatrice REST - Yassine Lamouchi",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080/calculatrice-rest"
+    }
+  ],
+  "item": [
+    {
+      "name": "Addition",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/calcul/addition?a=5&b=3"
+      }
+    },
+    {
+      "name": "Soustraction",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/calcul/soustraction?a=5&b=3"
+      }
+    },
+    {
+      "name": "Multiplication",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/calcul/multiplication?a=5&b=3"
+      }
+    },
+    {
+      "name": "Division",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/calcul/division?a=5&b=2"
+      }
+    }
+  ]
+}
